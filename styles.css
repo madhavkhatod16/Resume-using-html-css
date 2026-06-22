@@ -1,0 +1,166 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: #1f2933;
+  background: #f3f4f6;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.resume {
+  width: 210mm;
+  min-height: 297mm;
+  margin: 20px auto;
+  padding: 16mm 17mm;
+  background: #ffffff;
+}
+
+.header {
+  padding-bottom: 10px;
+  border-bottom: 1.5px solid #1f2933;
+  text-align: center;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+h1 {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+.headline {
+  margin-top: 4px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.contact {
+  margin-top: 6px;
+  color: #4b5563;
+  font-size: 12px;
+}
+
+a {
+  color: #1f2933;
+  text-decoration: none;
+}
+
+section {
+  margin-top: 12px;
+}
+
+h2 {
+  margin-bottom: 5px;
+  padding-bottom: 2px;
+  border-bottom: 1px solid #cbd5e1;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+h3 {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.item {
+  margin-top: 8px;
+}
+
+.item:first-of-type {
+  margin-top: 0;
+}
+
+.meta {
+  margin-top: 1px;
+  color: #4b5563;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+ul {
+  margin: 4px 0 0 18px;
+  padding: 0;
+}
+
+li {
+  margin-top: 2px;
+}
+
+section p + p {
+  margin-top: 3px;
+}
+
+@page {
+  size: A4;
+  margin: 0;
+}
+
+@media print {
+  body {
+    background: #ffffff;
+    font-size: 12px;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .resume {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 0;
+    padding: 13mm 14mm;
+  }
+
+  section {
+    margin-top: 9px;
+  }
+
+  h1 {
+    font-size: 26px;
+  }
+
+  h2 {
+    margin-bottom: 4px;
+    font-size: 12px;
+  }
+
+  h3 {
+    font-size: 12.5px;
+  }
+
+  .item {
+    margin-top: 6px;
+  }
+
+  ul {
+    margin-top: 3px;
+  }
+}
+
+@media (max-width: 760px) {
+  body {
+    background: #ffffff;
+  }
+
+  .resume {
+    width: 100%;
+    min-height: auto;
+    margin: 0;
+    padding: 22px;
+  }
+
+  .contact {
+    line-height: 1.55;
+  }
+}
